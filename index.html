@@ -13,11 +13,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/home.css">
 </head>
 <body>
-<header class="site-header">
+<header class="site-header home-header">
   <div class="wrap header-row">
-    <a href="index.html" class="brand"><img src="assets/logo-horizontal.svg" alt="PAILabs 파이랩스" width="173" height="65"></a>
+    <a href="index.html" class="brand"><img class="logo-dark" src="assets/logo-horizontal.svg" alt="PAILabs 파이랩스" width="173" height="65"><img class="logo-light" src="assets/logo-horizontal-white.svg" alt="" width="173" height="65"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
@@ -40,21 +41,8 @@
 </header>
 <main>
 
-<section class="hero">
-  <!-- 배경 영상 자리: <video class="hero-video" autoplay muted loop playsinline poster="..."><source src="assets/hero.mp4" type="video/mp4"></video> -->
-  <div class="hero-bg" aria-hidden="true">
-    <img src="assets/symbol-white.svg" alt="" class="hero-mark">
-  </div>
-  <div class="wrap hero-inner">
-    <span class="eyebrow on-dark">APP · AI SOFTWARE · ACADEMY</span>
-    <h1 class="hero-title">아이디어를<br>움직이는 소프트웨어로</h1>
-    <p class="hero-lead">파이랩스는 앱과 AI 소프트웨어를 개발합니다. 화면 속 서비스부터 센서와 기기를 다루는 피지컬 AI까지, 기획에서 출시까지 함께 만듭니다.</p>
-    <div class="btn-row">
-      <a class="btn btn-mint" href="contact.html">개발 문의하기</a>
-      <a class="btn btn-ghost-light" href="service.html">서비스 보기</a>
-    </div>
-  </div>
-</section>
+<div id="world" aria-label="파이랩스 소개 영상"></div>
+<div class="after-world">
 
 <section class="section">
   <div class="wrap">
@@ -127,6 +115,7 @@
   </div>
 </section>
 
+</div>
 </main>
 <footer class="site-footer">
   <div class="wrap footer-grid">
@@ -150,6 +139,8 @@
   </div>
 </footer>
 <script src="assets/site.js"></script>
+<script src="assets/scrub-engine.js"></script>
+<script src="assets/home.js"></script>
 
 </body>
 </html>

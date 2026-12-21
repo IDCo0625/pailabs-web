@@ -1,0 +1,31 @@
+/* 홈: 스크롤 영상(scroll-world) 위에 얹는 스타일 */
+#world{--sw-bg:#14213A;--sw-ink:#FFFFFF;--sw-ink-soft:#E4DED2;--sw-accent:#87CBB9;
+  --sw-font-display:'Noto Sans KR',system-ui,sans-serif;--sw-font-body:'Noto Sans KR',system-ui,sans-serif}
+.sw-copy__title{font-weight:800;word-break:keep-all;line-height:1.2}
+.sw-copy__body{word-break:keep-all}
+.sw-copy__eyebrow{letter-spacing:.12em}
+.sw-btn--primary{background:#87CBB9;color:#1B2B4B}
+.sw-btn--ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.sw-copy__tags li{color:#1B2B4B;background:#BFEFE0;border-color:transparent}
+.sw-route__label{color:#1B2B4B}
+.sw-topbar{display:none}
+.sw-scrollbar{z-index:70}
+/* 영상 위의 머리글: 투명 + 흰 글씨, 영상이 끝나면 원래 모양 */
+.home-header{position:fixed;left:0;right:0;top:0;z-index:65;background:transparent;border-bottom-color:transparent;backdrop-filter:none;transition:background .3s,border-color .3s}
+.home-header .logo-dark{display:none}
+.home-header .nav-link{color:#fff}
+.home-header .nav-cta{background:#87CBB9;color:#1B2B4B}
+.home-header .menu-btn{color:#fff}
+.home-header.solid{background:rgba(243,237,226,.94);backdrop-filter:blur(8px);border-bottom-color:var(--line)}
+.home-header.solid .logo-dark{display:block}
+.home-header.solid .logo-light{display:none}
+.home-header.solid .nav-link,.home-header.solid .menu-btn{color:var(--navy)}
+.home-header.solid .nav-cta{background:var(--navy);color:#fff}
+.brand img{display:block}
+/* 영상이 끝난 뒤 이어지는 내용이 영상을 덮으며 올라옴 */
+.after-world{position:relative;z-index:60;background:var(--ivory);box-shadow:0 -24px 48px rgba(0,0,0,.25)}
+body{background:var(--ivory)}
+@media (max-width:900px){
+  .home-header .site-nav{background:var(--ivory)}
+  .home-header .site-nav .nav-link{color:var(--navy)}
+}
