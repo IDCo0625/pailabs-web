@@ -2,129 +2,104 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>시안 미리보기 — 파이랩스 스크롤 홈페이지</title>
+<title>시안 (영상 연습본) — 파이랩스 PAI LABS</title>
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
 <style>
-*{box-sizing:border-box}
-html,body{margin:0;background:#0f1a30;color:#fff;font-family:'Noto Sans KR',system-ui,sans-serif}
-a{color:inherit}
-.bar{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;background:linear-gradient(rgba(15,26,48,.55),transparent)}
-.bar img{height:52px;width:auto;margin-left:-12px;display:block}
-.bar nav{display:flex;gap:28px;align-items:center;font-size:15px;font-weight:500}
-.bar nav a{text-decoration:none}
-.bar .cta{background:#87CBB9;color:#1B2B4B;font-weight:700;padding:10px 20px;border-radius:999px}
-.tag{position:fixed;right:16px;bottom:16px;z-index:30;background:#F3EDE2;color:#1B2B4B;font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px}
-/* 스크롤 무대 */
-.stage{position:fixed;inset:0;overflow:hidden}
-.layer{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;will-change:transform,opacity;transform-origin:50% 55%}
-.layer::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,26,48,.72) 0%,rgba(15,26,48,.25) 55%,rgba(15,26,48,0) 100%)}
-.track{position:relative;z-index:10}
-.scene{height:180vh;display:flex;align-items:flex-start}
-.copy{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:0 6vw;max-width:720px}
-.eyebrow{font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:.14em;font-size:14px;color:#87CBB9}
-.copy h1,.copy h2{margin:0;font-weight:800;letter-spacing:-.02em;line-height:1.2;text-shadow:0 2px 24px rgba(0,0,0,.35)}
-.copy h1{font-size:clamp(38px,6vw,68px)}
-.copy h2{font-size:clamp(32px,4.6vw,54px)}
-.copy p{margin:0;font-size:clamp(16px,1.6vw,19px);color:#EDE7DC;max-width:520px;line-height:1.7;text-shadow:0 1px 12px rgba(0,0,0,.4)}
-.btn{align-self:flex-start;display:inline-flex;align-items:center;min-height:48px;padding:12px 26px;border-radius:999px;background:#87CBB9;color:#1B2B4B;font-weight:700;text-decoration:none;margin-top:6px}
-.btn.ghost{background:transparent;border:1.5px solid rgba(255,255,255,.8);color:#fff}
-.chip{align-self:flex-start;font-size:12px;font-weight:700;background:#D6C7B0;color:#1B2B4B;padding:3px 10px;border-radius:999px}
-.dots{position:fixed;left:24px;top:50%;transform:translateY(-50%);z-index:15;display:flex;flex-direction:column;gap:10px}
-.dots span{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.35);transition:.3s}
-.dots span.on{background:#87CBB9;height:24px;border-radius:6px}
-.hint{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:15;font-size:13px;color:#EDE7DC;opacity:.85;transition:opacity .4s}
-@media (max-width:760px){
-  .bar nav a:not(.cta){display:none}
-  .layer::after{background:linear-gradient(0deg,rgba(15,26,48,.85) 0%,rgba(15,26,48,.35) 55%,rgba(15,26,48,.15) 100%)}
-  .copy{justify-content:flex-end;padding-bottom:16vh}
-  .dots{left:10px}
-}
+  :root, .sw-root {
+    --sw-bg: #14213A;
+    --sw-ink: #FFFFFF;
+    --sw-ink-soft: #E4DED2;
+    --sw-accent: #87CBB9;
+    --sw-font-display: 'Noto Sans KR', system-ui, sans-serif;
+    --sw-font-body: 'Noto Sans KR', system-ui, sans-serif;
+  }
+  .sw-copy__title{font-weight:800;word-break:keep-all;line-height:1.2}
+  .sw-copy__body{word-break:keep-all}
+  .sw-copy__eyebrow{letter-spacing:.12em}
+  .sw-brand__mark{width:44px;height:44px;border-radius:0;box-shadow:none;background:url(../assets/symbol-white.svg) center/contain no-repeat}
+  .sw-brand__name{font-weight:800;letter-spacing:.02em}
+  .sw-topcta{background:#87CBB9;color:#1B2B4B}
+  .sw-btn--primary{background:#87CBB9;color:#1B2B4B}
+  .sw-btn--ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+  .sw-nav{background:rgba(20,33,58,.45);border-color:rgba(255,255,255,.18)}
+  .sw-nav__item{color:#E4DED2}
+  .sw-nav__item.is-active{color:#1B2B4B}
+  .sw-copy__tags li{color:#1B2B4B;background:#BFEFE0;border-color:transparent}
+  .draft-tag{position:fixed;right:14px;bottom:14px;z-index:70;background:#F3EDE2;color:#1B2B4B;font:700 12px 'Noto Sans KR',sans-serif;padding:6px 12px;border-radius:999px}
 </style>
 </head>
 <body>
-<header class="bar">
-  <img src="../assets/logo-horizontal-white.svg" alt="PAILabs 파이랩스">
-  <nav><a href="#s2">AI 아카데미</a><a href="#s3">파이랩스 AI</a><a href="#s4">팝켓</a><a href="#s5">학교패스</a><a class="cta" href="#s6">문의하기</a></nav>
-</header>
+<div id="top"></div>
+<div id="world"></div>
+<div class="draft-tag">시안 · 영상 연습본 (720p)</div>
 
-<div class="stage" aria-hidden="true">
-  <div class="layer" style="background-image:url(https://d8j0ntlcm91z4.cloudfront.net/user_3Kh5nUFluCqoXXQrzp6v2GahlTO/hf_20261210_081031_17f5d6e9-6964-424f-b4c1-1783e8430560.png)"></div>
-  <div class="layer" style="background-image:url(https://d8j0ntlcm91z4.cloudfront.net/user_3Kh5nUFluCqoXXQrzp6v2GahlTO/hf_20261210_081031_75ee5b9e-c8f6-44ff-9759-9ee9edd428b3.png)"></div>
-  <div class="layer" style="background-image:url(https://d8j0ntlcm91z4.cloudfront.net/user_3Kh5nUFluCqoXXQrzp6v2GahlTO/hf_20261210_081032_0e3f2009-deac-469d-bfed-2b689544a9ac.png)"></div>
-  <div class="layer" style="background-image:url(https://d8j0ntlcm91z4.cloudfront.net/user_3Kh5nUFluCqoXXQrzp6v2GahlTO/hf_20261210_081030_bcc2c606-d5b6-47c9-a1a9-5cf59034417e.png)"></div>
-  <div class="layer" style="background-image:url(https://d8j0ntlcm91z4.cloudfront.net/user_3Kh5nUFluCqoXXQrzp6v2GahlTO/hf_20261210_081032_6c915338-9724-496b-b685-0e02008a89a5.png)"></div>
-  <div class="layer" style="background-image:url(https://d8j0ntlcm91z4.cloudfront.net/user_3Kh5nUFluCqoXXQrzp6v2GahlTO/hf_20261210_081032_c2838c19-4356-43f9-9001-1d54fe02ebd4.png)"></div>
-</div>
-
-<div class="dots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
-<div class="hint">아래로 스크롤해 보세요 ↓</div>
-
-<main class="track">
-  <section class="scene" id="s1"><div class="copy">
-    <span class="eyebrow">PAI LABS · APP &amp; AI SOFTWARE</span>
-    <h1>아이디어를<br>움직이는 소프트웨어로</h1>
-    <p>파이랩스는 앱과 AI 소프트웨어를 만들고, 그 기술을 가르칩니다.</p>
-  </div></section>
-  <section class="scene" id="s2"><div class="copy">
-    <span class="eyebrow">AI ACADEMY</span>
-    <h2>손으로 만들고,<br>AI로 생각하는 수업</h2>
-    <p>특성화고 학생들이 아두이노와 로봇팔, 드론으로 직접 만들며 AI를 배웁니다.</p>
-    <a class="btn ghost" href="../academy.html">AI 아카데미 보기</a>
-  </div></section>
-  <section class="scene" id="s3"><div class="copy">
-    <span class="eyebrow">PAILABS AI</span><span class="chip">개발 중</span>
-    <h2>여러 AI를<br>한 화면에서</h2>
-    <p>Claude, ChatGPT, Gemini를 학생 계정 없이 수업 단위로 쓰는 교육용 AI 플랫폼.</p>
-  </div></section>
-  <section class="scene" id="s4"><div class="copy">
-    <span class="eyebrow">POPKET</span><span class="chip">개발 중</span>
-    <h2>휴대폰 하나로<br>끝내는 여행</h2>
-    <p>여행자 커뮤니티, 지도 길찾기, 티켓 보관까지 한 앱에.</p>
-  </div></section>
-  <section class="scene" id="s5"><div class="copy">
-    <span class="eyebrow">SCHOOLPASS</span><span class="chip">개발 중</span>
-    <h2>학교 방문,<br>QR 하나로</h2>
-    <p>웹·카카오톡으로 예약하고, 지킴이실에서 QR로 입교·퇴교를 확인합니다.</p>
-  </div></section>
-  <section class="scene" id="s6" style="height:140vh"><div class="copy">
-    <span class="eyebrow">CONTACT</span>
-    <h2>함께 만들어 볼까요?</h2>
-    <p>서비스 도입, 개발, 교육 문의를 남겨 주세요.</p>
-    <a class="btn" href="../contact.html">문의하기</a>
-  </div></section>
-</main>
-
-<div class="tag">시안 · 이미지 미리보기</div>
-
+<script src="../assets/scrub-engine.js"></script>
 <script>
-(function(){
-  var layers=[].slice.call(document.querySelectorAll('.layer'));
-  var scenes=[].slice.call(document.querySelectorAll('.scene'));
-  var dots=[].slice.call(document.querySelectorAll('.dots span'));
-  var hint=document.querySelector('.hint');
-  function frame(){
-    var vh=innerHeight, y=scrollY, mid=y+vh*0.5;
-    scenes.forEach(function(s,i){
-      var top=s.offsetTop, h=s.offsetHeight;
-      var p=(mid-top)/h;                 // 0..1 within scene
-      var o=1;
-      if(p<0.12) o=Math.max(0,(p+0.12)/0.24);
-      if(p>0.88) o=Math.max(0,1-(p-0.88)/0.24);
-      if(p<-0.12||p>1.12) o=0;
-      var z=1.04+Math.min(Math.max(p,0),1)*0.22;   // 카메라가 앞으로 다가가는 느낌
-      layers[i].style.opacity=o.toFixed(3);
-      layers[i].style.transform='scale('+z.toFixed(4)+')';
-      if(dots[i]) dots[i].classList.toggle('on',p>=0&&p<1);
-    });
-    hint.style.opacity=y>40?0:.85;
-  }
-  addEventListener('scroll',function(){requestAnimationFrame(frame)},{passive:true});
-  addEventListener('resize',frame);
-  frame();
-})();
+  var V = 'https://d2ol7oe51mr4n9.cloudfront.net/user_3Kh5nUFluCqoXXQrzp6v2GahlTO/';
+  var S = 'https://d8j0ntlcm91z4.cloudfront.net/user_3Kh5nUFluCqoXXQrzp6v2GahlTO/';
+  mountScrollWorld(document.getElementById('world'), {
+    brand: { name: 'PAILabs', href: '../' },
+    cta: { label: '문의하기', href: '../contact.html' },
+    hint: '스크롤해서 들어가 보세요',
+    diveScroll: 1.4,
+    connScroll: 0.9,
+    sections: [
+      { id: 'home', label: '파이랩스',
+        still: S + 'hf_20261210_081031_17f5d6e9-6964-424f-b4c1-1783e8430560.png',
+        clip: V + '4eef715e-66d3-4557-80e9-1bbc70d60065.mp4', accent: '#87CBB9',
+        eyebrow: 'PAI LABS · APP & AI SOFTWARE',
+        title: '아이디어를 움직이는 소프트웨어로',
+        body: '파이랩스는 앱과 AI 소프트웨어를 만들고, 그 기술을 가르칩니다.',
+        tags: [] },
+      { id: 'academy', label: 'AI 아카데미',
+        still: S + 'hf_20261210_081031_75ee5b9e-c8f6-44ff-9759-9ee9edd428b3.png',
+        clip: V + '3e5c1b8f-e853-429c-aa4f-3f4c57cb5681.mp4', accent: '#87CBB9',
+        eyebrow: 'AI ACADEMY',
+        title: '손으로 만들고, AI로 생각하는 수업',
+        body: '특성화고 학생들이 아두이노와 로봇팔, 드론으로 직접 만들며 AI를 배웁니다.',
+        tags: ['피지컬 AI', 'AI 반도체', '드론항공우주'] },
+      { id: 'pailabs-ai', label: '파이랩스 AI',
+        still: S + 'hf_20261210_081032_0e3f2009-deac-469d-bfed-2b689544a9ac.png',
+        clip: V + 'cad6223d-2d1e-42e7-ad6c-0c5577b69866.mp4', accent: '#BFEFE0',
+        eyebrow: 'PAILABS AI',
+        title: '여러 AI를 한 화면에서',
+        body: 'Claude, ChatGPT, Gemini를 학생 계정 없이 수업 단위로 쓰는 교육용 AI 플랫폼.',
+        tags: ['개발 중'] },
+      { id: 'popket', label: '팝켓',
+        still: S + 'hf_20261210_081030_bcc2c606-d5b6-47c9-a1a9-5cf59034417e.png',
+        clip: V + 'a4ae1eb5-6228-4a6e-a785-1dc9b83c32c0.mp4', accent: '#87CBB9',
+        eyebrow: 'POPKET',
+        title: '휴대폰 하나로 끝내는 여행',
+        body: '여행자 커뮤니티, 지도 길찾기, 티켓 보관까지 한 앱에.',
+        tags: ['개발 중'] },
+      { id: 'schoolpass', label: '학교패스',
+        still: S + 'hf_20261210_081032_6c915338-9724-496b-b685-0e02008a89a5.png',
+        clip: V + '44e8abb5-5cdb-4adc-96f6-4a0a3d42b0d8.mp4', accent: '#87CBB9',
+        eyebrow: 'SCHOOLPASS',
+        title: '학교 방문, QR 하나로',
+        body: '웹·카카오톡으로 예약하고, 지킴이실에서 QR로 입교·퇴교를 확인합니다.',
+        tags: ['개발 중'] },
+      { id: 'contact', label: '문의',
+        still: S + 'hf_20261210_081032_c2838c19-4356-43f9-9001-1d54fe02ebd4.png',
+        clip: V + '423c45ee-b5ed-41e1-b4ff-1ac81248d59a.mp4', accent: '#87CBB9',
+        eyebrow: 'CONTACT',
+        title: '함께 만들어 볼까요?',
+        body: '서비스 도입, 개발, 교육 문의를 남겨 주세요.',
+        tags: [],
+        cta: { primary: { label: '문의하기', href: '../contact.html' },
+               secondary: { label: '회사 소개', href: '../company.html' } } }
+    ],
+    connectors: [
+      V + '982d0419-63aa-422f-a028-c11d7dd14cd9.mp4',
+      V + '6119a7e9-31e1-41fd-9a26-f7b67ac6c4d6.mp4',
+      V + 'd6e0e398-f201-4dcf-ad8d-a29b2efb4f9f.mp4',
+      V + '5c8e13fd-551b-4213-9b26-2f62152e7bca.mp4',
+      V + '48b8857e-11c9-4e0c-9bda-84d913a6def1.mp4'
+    ]
+  });
 </script>
 </body>
 </html>
