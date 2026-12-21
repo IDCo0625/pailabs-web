@@ -6,11 +6,11 @@
   // 영상·사진은 Higgsfield 저장소 주소. 컴퓨터는 1080p 본편(D), 휴대폰은 720p 가벼운 판(M).
   var U = 'https://d2ol7oe51mr4n9.cloudfront.net/user_3Kh5nUFluCqoXXQrzp6v2GahlTO/';
   var S = 'https://d8j0ntlcm91z4.cloudfront.net/user_3Kh5nUFluCqoXXQrzp6v2GahlTO/';
-  var D = { 0: 'e0bb3239-3b8b-4ce1-a1af-b2afde6c20c1', 1: 'd7e91f7d-5e8d-44a4-9d59-4a0d3796c4cb', 2: '8d5594d2-7571-474b-811e-f2ed7d922ab4',
+  var D = { 0: '3fdd7e13-7142-443c-9269-08b5c3fc507c', 1: 'd7e91f7d-5e8d-44a4-9d59-4a0d3796c4cb', 2: '8d5594d2-7571-474b-811e-f2ed7d922ab4',
               3: 'ba43e099-a4eb-4509-9c02-c9b1f2949f14', 4: 'b1b1ecae-7fd6-4460-ae4f-ed558274767e', 5: '4d00d4a8-434b-4e2c-b2d6-b495974ac87c' };
   var DC = [ '3b804886-4141-4b5e-9aef-518ab7f0efaf', '44214b9e-0eed-4b18-851c-744f3ab6cc36', '8606e9a4-fb5b-4a47-8cbf-fa747f4efdd9',
              '49007feb-c430-4745-b051-5ffda5278b0d', '1bd65ee0-b939-41c4-b5a3-8c0b8c99d613' ];
-  var M = ['6ad56736-a3d0-4e1a-9cdb-6d9d2fce5e46', '3e5c1b8f-e853-429c-aa4f-3f4c57cb5681', 'cad6223d-2d1e-42e7-ad6c-0c5577b69866',
+  var M = ['93efc7bf-833e-4687-94f2-00d513167b08', '3e5c1b8f-e853-429c-aa4f-3f4c57cb5681', 'cad6223d-2d1e-42e7-ad6c-0c5577b69866',
            'a4ae1eb5-6228-4a6e-a785-1dc9b83c32c0', '44e8abb5-5cdb-4adc-96f6-4a0a3d42b0d8', '423c45ee-b5ed-41e1-b4ff-1ac81248d59a'];
   var MC = ['982d0419-63aa-422f-a028-c11d7dd14cd9', '6119a7e9-31e1-41fd-9a26-f7b67ac6c4d6', 'd6e0e398-f201-4dcf-ad8d-a29b2efb4f9f',
             '5c8e13fd-551b-4213-9b26-2f62152e7bca', '48b8857e-11c9-4e0c-9bda-84d913a6def1'];
